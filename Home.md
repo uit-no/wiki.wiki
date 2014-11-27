@@ -26,3 +26,18 @@ Your copyright notice should contain the names of all persons who are involved i
     Copyright (c) [year] [full name(s)], University of Tromsø - The Arctic University of Norway
 
 If people from other organizations are involved, then... you figure it out.
+
+
+### GitHub account
+
+Have one. Or make one. Name doesn't matter.
+
+
+### Membership in "UiT-ITA" on GitHub
+
+TODO (can people apply for membership or do you have to be invited?)
+
+
+### Repositories
+
+TODO (do you have to be careful to make a repository in the organization or can you make any of your repositories appear here?)
