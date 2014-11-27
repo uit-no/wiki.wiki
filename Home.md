@@ -1,1 +1,28 @@
-Welcome to the wiki wiki!
+# The IT department's GitHub presence
+
+We publish our open source projects here.
+
+
+## Publishing guidelines
+
+In order to publish your project here, you should have a license in place, and a git repository to push to. For the latter to appear here, you need to have a GitHub account which should become a member of our GitHub "organization".
+
+
+### Picking a license
+
+You need to choose a license that fits your project and is compatible with all licenses of libraries you use in your product. We place no restrictions on you which license that should be, however, if the choice is yours, two widely used ones that we like to recommend are the MIT license and the GPLv3.
+
+The [MIT license](http://choosealicense.com/licenses/mit/) is a good pick when you want to place almost no restrictions on your product. People who build on your product have to credit you, and you can not be held liable for anything. That's it. The linked page includes instructions on how to apply this license.
+
+The [GPLv3](http://choosealicense.com/licenses/gpl-3.0/) is a more restrictive license that requires anybody who distributes or builds upon your product to make the source available under the same terms. Note that this does not rule out commercial uses of your product. The linked page includes instructions on how to apply this license.
+
+If you want to read more about which license to pick, GitHub has made a handy guide: [choosealicense.com](http://choosealicense.com/). Another good starting point is [Civic commons'](http://wiki.civiccommons.org/Choosing_a_License) guide.
+
+
+### Copyright notice
+
+Your copyright notice should contain the names of all persons who were involved in development, and the university. Example:
+
+    Copyright (c) [year] [full name(s)], University of Tromsø - The Arctic University of Norway
+
+If people from other organizat
