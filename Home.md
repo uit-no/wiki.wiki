@@ -14,14 +14,14 @@ You need to choose a license that fits your project and is compatible with all l
 
 The [MIT license](http://choosealicense.com/licenses/mit/) is a good pick when you want to place almost no restrictions on your product. People who build on your product have to credit you, and you can not be held liable for anything. That's it. The linked page includes instructions on how to apply this license.
 
-The [GPLv3](http://choosealicense.com/licenses/gpl-3.0/) is a more restrictive license that requires anybody who distributes or builds upon your product to make the source available under the same terms. Note that this does not rule out commercial uses of your product. The linked page includes instructions on how to apply this license.
+The [GPLv3](http://choosealicense.com/licenses/gpl-3.0/) is a more restrictive license that requires anybody who distributes or builds upon your product to make its source available under the same terms. Note that this does not rule out commercial uses of your product. The linked page includes instructions on how to apply this license.
 
 If you want to read more about which license to pick, GitHub has made a handy guide: [choosealicense.com](http://choosealicense.com/). Another good starting point is [Civic commons'](http://wiki.civiccommons.org/Choosing_a_License) guide.
 
 
 ### Copyright notice
 
-Your copyright notice should contain the names of all persons who were involved in development, and the university. Example:
+Your copyright notice should contain the names of all persons who are involved in development, and the university. Example:
 
     Copyright (c) [year] [full name(s)], University of Tromsø - The Arctic University of Norway
 
