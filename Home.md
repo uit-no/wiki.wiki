@@ -5,7 +5,7 @@ We publish our open source projects here.
 
 ## Publishing guidelines
 
-In order to publish your project here, you should have a license in place, and a git repository to push to. For the latter to appear here, you need to have a GitHub account which should become a member of our GitHub "organization".
+In order to publish your project here, you should have a license in place, and a git repository to push to. For the repository to appear here, you need to have a GitHub account which should become a member of our GitHub "organization".
 
 
 ### Picking a license
@@ -25,4 +25,4 @@ Your copyright notice should contain the names of all persons who were involved 
 
     Copyright (c) [year] [full name(s)], University of Tromsø - The Arctic University of Norway
 
-If people from other organizat
+If people from other organizations are involved, then... you figure it out.
