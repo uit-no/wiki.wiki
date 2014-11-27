@@ -5,7 +5,7 @@ We publish our open source projects here.
 
 ## Publishing guidelines
 
-In order to publish your project here, you should have a license in place, and a git repository to push to. For the repository to appear here, you need to have a GitHub account which should become a member of our GitHub "organization".
+In order to publish your project here, you should have a license and copyright notice in place, and a git repository to push to. For the repository to appear here, you need to have a GitHub account which should become a member of our GitHub "organization". In the following, we provide a little bit of guidance with all of this.
 
 
 ### Picking a license
