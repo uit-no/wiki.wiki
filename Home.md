@@ -41,3 +41,8 @@ TODO (can people apply for membership or do you have to be invited?)
 ### Repositories
 
 TODO (do you have to be careful to make a repository in the organization or can you make any of your repositories appear here?)
+
+
+## Help!
+
+Go ask (in no particular order) Jonas Juselius, Lars Tiede, or Ole Martin Bjørndalen.
