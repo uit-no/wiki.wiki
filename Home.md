@@ -35,7 +35,7 @@ Have one. Or [make one](https://help.github.com/articles/signing-up-for-a-new-gi
 
 ### Membership in "UiT-ITA" on GitHub
 
-TODO (can people apply for membership or do you have to be invited?)
+Once you have a GitHub account, you have to be invited to the organization (you can not apply for membership on GitHub). Just contact one of the guys mentioned in "Help!" below and we add you.
 
 
 ### Repositories in our GitHub organization
