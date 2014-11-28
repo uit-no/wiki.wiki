@@ -1,4 +1,4 @@
-# The IT department's GitHub presence
+# The IT department's GitHub organization
 
 We publish our open source projects here.
 
@@ -38,12 +38,12 @@ Have one. Or make one. Name doesn't matter.
 TODO (can people apply for membership or do you have to be invited?)
 
 
-### Repositories
+### Repositories in our GitHub organization
 
 TODO (do you have to be careful to make a repository in the organization or can you make any of your repositories appear here?)
 
 
-### Repos on source.uit.no
+### Repositories on source.uit.no
 
 TODO (check [https://github.com/UiT-ITA/wiki/issues/1](https://github.com/UiT-ITA/wiki/issues/1))
 
