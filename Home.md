@@ -40,7 +40,7 @@ TODO (can people apply for membership or do you have to be invited?)
 
 ### Repositories in our GitHub organization
 
-TODO (do you have to be careful to make a repository in the organization or can you make any of your repositories appear here?)
+You can either create a new repository from within the organization (TODO you have to be admin for that? right?), or you can "transfer ownership" of an existing repository to the organization (use "UiT-ITA" as username to transfer ownership to) (TODO for that, you need to be admin). 
 
 
 ### Repositories on source.uit.no
