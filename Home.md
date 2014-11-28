@@ -25,7 +25,7 @@ Your copyright notice should contain the names of all persons who are involved i
 
     Copyright (c) [year] [full name(s)], University of Tromsø - The Arctic University of Norway
 
-If people from other organizations are involved, then... you figure it out.
+If people from other organizations are involved, then... you figure it out. Rule of thumb: give credit where credit is due.
 
 
 ### GitHub account
