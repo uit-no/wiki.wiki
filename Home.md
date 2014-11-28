@@ -10,13 +10,13 @@ In order to publish your project here, you should have a license and copyright n
 
 ### Picking a license
 
-You need to choose a license that fits your project and is compatible with all licenses of libraries you use in your product. We place no restrictions on you which license that should be, however, if the choice is yours, two widely used ones that we like to recommend are the MIT license and the GPLv3.
+You need to choose a license that fits your project and is compatible with all licenses of libraries you use in your product. We place no restrictions on you which license that should be, however, if the choice is yours, two widely used ones that we can recommend are the MIT license for "everything goes" projects and the GPLv3 if you want a viral license.
 
 The [MIT license](http://choosealicense.com/licenses/mit/) is a good pick when you want to place almost no restrictions on your product. People who build on your product have to credit you, and you can not be held liable for anything. That's it. The linked page includes instructions on how to apply this license.
 
 The [GPLv3](http://choosealicense.com/licenses/gpl-3.0/) is a more restrictive license that requires anybody who distributes or builds upon your product to make its source available under the same terms. Note that this does not rule out commercial uses of your product. The linked page includes instructions on how to apply this license.
 
-If you want to read more about which license to pick, GitHub has made a handy guide: [choosealicense.com](http://choosealicense.com/). Another good starting point is [Civic commons'](http://wiki.civiccommons.org/Choosing_a_License) guide.
+If you want to read more about which license to pick, GitHub has made a handy guide: [choosealicense.com](http://choosealicense.com/). Other good starting points are [Civic commons'](http://wiki.civiccommons.org/Choosing_a_License) and [GNU / FSF's](http://www.gnu.org/licenses/license-recommendations.html) guides. Note that all of them recommend different licenses! Luckily, most licenses are compatible with each other, and can roughly be placed into one of the two above outlined categories.
 
 
 ### Copyright notice
