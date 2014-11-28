@@ -5,7 +5,7 @@ We publish our open source projects here.
 
 ## Publishing guidelines
 
-In order to publish your project here, you should have a license and copyright notice in place, and a git repository to push to. For the repository to appear here, you need to have a GitHub account which should become a member of our GitHub "organization". In the following, we provide a little bit of guidance with all of this.
+In order to publish your project here, you should have a license and copyright notice in place, and a git repository to push to. For the repository to appear here, you need to have a GitHub account which should become a member of our GitHub "organization". As soon as you have a repository and can push to it, you might want to consider to TODO("flytte eller speile"). In the following, we provide a little bit of guidance with all of this.
 
 
 ### Picking a license
@@ -41,6 +41,11 @@ TODO (can people apply for membership or do you have to be invited?)
 ### Repositories
 
 TODO (do you have to be careful to make a repository in the organization or can you make any of your repositories appear here?)
+
+
+### Repos on source.uit.no
+
+TODO (check [https://github.com/UiT-ITA/wiki/issues/1](https://github.com/UiT-ITA/wiki/issues/1))
 
 
 ## Help!
