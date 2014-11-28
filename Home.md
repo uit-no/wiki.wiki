@@ -30,7 +30,7 @@ If people from other organizations are involved, then... you figure it out. Rule
 
 ### GitHub account
 
-Have one. Or make one. Name doesn't matter.
+Have one. Or [make one](https://help.github.com/articles/signing-up-for-a-new-github-account/). Name doesn't matter. Free account is fine.
 
 
 ### Membership in "UiT-ITA" on GitHub
