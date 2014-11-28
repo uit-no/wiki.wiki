@@ -16,7 +16,7 @@ The [MIT license](http://choosealicense.com/licenses/mit/) is a good pick when y
 
 The [GPLv3](http://choosealicense.com/licenses/gpl-3.0/) is a more restrictive license that requires anybody who distributes or builds upon your product to make its source available under the same terms. Note that this does not rule out commercial uses of your product. The linked page includes instructions on how to apply this license.
 
-If you want to read more about which license to pick, GitHub has made a handy guide: [choosealicense.com](http://choosealicense.com/). Other good starting points are [Civic commons'](http://wiki.civiccommons.org/Choosing_a_License) and [GNU / FSF's](http://www.gnu.org/licenses/license-recommendations.html) guides. Note that all of them recommend different licenses! Luckily, most licenses can roughly be placed into one of the two above outlined categories, and most licenses in a category are compatible with each other.
+If you want to read more about which license to pick, GitHub has made a handy guide: [choosealicense.com](http://choosealicense.com/). Other good starting points are [Civic commons'](http://wiki.civiccommons.org/Choosing_a_License) and [GNU / FSF's](http://www.gnu.org/licenses/license-recommendations.html) guides. Note that all of them recommend different licenses! Most licenses can roughly be placed into one of the two above outlined categories, though, and luckily most licenses in a category are compatible with each other.
 
 
 ### Copyright notice
