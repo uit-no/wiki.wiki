@@ -49,7 +49,7 @@ You can either create a new repository from within the organization, or you can 
 
 ### Strategies to deal with multiple repos (e.g. one on source.uit.no, one here)
 
-How you use your repositories here is up to you. You could use this place as your "origin" you push to all the time, or you could push only certain branches occasionally, or you could set up a hook on source.uit.no that pushes changes here automatically. We are not aware of really good "best practices" that we could recommend here, so just do what you think is best. Suggestions are welcome!
+How you use your repositories here is up to you. You could use this place as your "origin" you push to all the time, or you could push only certain branches occasionally, or you could set up a hook on source.uit.no that pushes changes here automatically. We are not aware of really good "best practices" that we could recommend here. Suggestions are welcome!
 
 
 ## Help!
