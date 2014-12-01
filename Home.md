@@ -16,7 +16,7 @@ You need to choose a license that fits your project and is compatible with all l
 
 The [MIT license](http://choosealicense.com/licenses/mit/) is a good pick when you want to place almost no restrictions on your product. People who build on your product have to credit you, and you can not be held liable for anything. That's it. Note that this allows anybody to convert your product into proprietary closed-source software.
 
-The [GPLv3](http://choosealicense.com/licenses/gpl-3.0/) is a more restrictive ["copyleft"](http://www.gnu.org/copyleft/copyleft.html) license that requires anybody who distributes or builds on your product to make its source available under the same terms. Commercial use is still allowed.
+The [GPLv3](http://choosealicense.com/licenses/gpl-3.0/) is a more restrictive ["copyleft"](http://www.gnu.org/copyleft/copyleft.html) license that requires anybody who distributes or builds on your product to make its source available under the same terms. Commercial use is allowed.
 
 The linked pages include instructions on how to apply the respective license to your work.
 
