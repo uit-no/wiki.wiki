@@ -14,13 +14,15 @@ In the following, we provide a little bit of guidance with all of this.
 
 You need to choose a license that fits your project and is compatible with all licenses of libraries you use in your product. We place no restrictions on you which license that should be, however, if the choice is yours, two widely used ones that we can recommend are the MIT license for "everything goes" projects and the GPLv3 if you want a more restrictive viral license.
 
-The [MIT license](http://choosealicense.com/licenses/mit/) is a good pick when you want to place almost no restrictions on your product. People who build on your product have to credit you, and you can not be held liable for anything. That's it. Note that this allows anybody to convert your product into proprietary closed-source software.
+The [MIT license](http://choosealicense.com/licenses/mit/) is a good pick when you want to place almost no restrictions on your product. People who build on your product have to credit you, and you can not be held liable for anything. That's it. Anybody can build on your work and release the result as proprietary and closed-source software.
 
-The [GPLv3](http://choosealicense.com/licenses/gpl-3.0/) is a more restrictive ["copyleft"](http://www.gnu.org/copyleft/copyleft.html) license that requires anybody who distributes or builds on your product to make its source available under the same terms. Commercial use is allowed.
+The [GPLv3](http://choosealicense.com/licenses/gpl-3.0/) is a more restrictive ["copyleft"](http://www.gnu.org/copyleft/copyleft.html) license that requires anybody who distributes or builds on your product to make its source available under the same terms. Commercial use is of course still allowed. If your project is a server-side application, consider to use the [AGPLv3](http://choosealicense.com/licenses/agpl-3.0/), which is exactly like the GPLv3, but with an additional clause that grants users who interact with the software over a network the right to get its source ("network use is distribution").
 
 The linked pages include instructions on how to apply the respective license to your work.
 
-If you want to read more about licenses to pick, GitHub has made a handy guide: [choosealicense.com](http://choosealicense.com/). Other good starting points are [Civic commons'](http://wiki.civiccommons.org/Choosing_a_License) and [GNU / FSF's](http://www.gnu.org/licenses/license-recommendations.html) guides. Note that all of them recommend different licenses! Most licenses can roughly be placed into one of the two above outlined categories, though, and luckily most licenses in a category are compatible with each other.
+If you want to read more about licenses to pick, good starting points are [Civic commons'](http://wiki.civiccommons.org/Choosing_a_License) and [GNU / FSF's](http://www.gnu.org/licenses/license-recommendations.html) guides. GitHub has also made a handy guide: [choosealicense.com](http://choosealicense.com/). Note that all of them recommend different licenses! Most licenses can roughly be placed into one of the two above outlined categories, though, and luckily most licenses in a category are compatible with each other.
+
+A good rule-of-thumb which kind of license is appropriate for your project is: the larger the contribution of your project to the state of the art, the more reason you have to lean towards a more restrictive "copyleft" license.
 
 
 ### Copyright notice
