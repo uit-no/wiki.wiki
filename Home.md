@@ -24,8 +24,6 @@ The linked pages include instructions on how to apply the respective license to 
 
 If you want to read more about open source licenses you can pick, good starting points are [Civic commons'](http://wiki.civiccommons.org/Choosing_a_License) and [GNU / FSF's](http://www.gnu.org/licenses/license-recommendations.html) guides. GitHub has also made a handy guide: [choosealicense.com](http://choosealicense.com/). Note that all of them recommend different licenses! Most licenses can roughly be placed into one of the two above outlined categories ("permissive" and "copyleft"), though, and luckily most licenses within a category are compatible with each other.
 
-If you have no idea which kind of license is appropriate for your project, one rule-of-thumb is: the larger the contribution of your project, the more reason you have to lean towards a more restrictive "copyleft" license.
-
 
 ### Copyright notice
 
