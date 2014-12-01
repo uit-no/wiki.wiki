@@ -1,3 +1,5 @@
+GitHub's [help pages about organizations](https://help.github.com/categories/organizations/)
+
 ## Adding a user
 
 A user first needs a GitHub account.
