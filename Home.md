@@ -5,7 +5,7 @@ We publish our open source projects here.
 
 ## Publishing guidelines
 
-In order to publish your project here, you should have a license and copyright notice in place, and a git repository to push to. For the repository to appear here, you need to have a GitHub account which should become a member of our GitHub "organization". As soon as you have a repository and can push to it, you might want to consider to TODO("flytte eller speile"). In the following, we provide a little bit of guidance with all of this.
+In order to publish your project here, you need a license and copyright notice in place, and a git repository to push to. For the repository to appear here, you need to have a GitHub account which should become a member of our GitHub "organization". If you end up hosting your project in two repositories (for example one on source.uit.no and one here), you can consider different strategies how to deal with them without confusion and chaos. In the following, we provide a little bit of guidance with all of this.
 
 
 ### Picking a license
@@ -25,7 +25,7 @@ Your copyright notice should contain the names of all persons who are involved i
 
     Copyright (c) [year] [full name(s)], University of Tromsø - The Arctic University of Norway
 
-If people from other organizations are involved, then... you figure it out. Rule of thumb: give credit where credit is due.
+If people from other organizations are involved, then... you figure it out.
 
 
 ### GitHub account
@@ -40,7 +40,7 @@ Once you have a GitHub account, you have to be invited to the organization (you 
 
 ### Repositories in our GitHub organization
 
-You can either create a new repository from within the organization (TODO you have to be admin for that? right?), or you can "transfer ownership" of an existing repository to the organization (use "UiT-ITA" as username to transfer ownership to) (TODO for that, you need to be admin). 
+You can either create a new repository from within the organization, or you can "transfer ownership" of an existing repository to the organization (use "UiT-ITA" as username to transfer ownership to). 
 
 
 ### Repositories on source.uit.no
