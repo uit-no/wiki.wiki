@@ -5,18 +5,20 @@ We publish our open source projects here.
 
 ## Publishing guidelines
 
-In order to publish your project here, you need a license and copyright notice in place, and a git repository to push to. For the repository to appear here, you need to have a GitHub account which should become a member of our GitHub "organization". If you end up hosting your project in two repositories (for example one on source.uit.no and one here), you can consider different strategies how to deal with them without confusion and chaos. In the following, we provide a little bit of guidance with all of this.
+In order to publish your project here, you need a license and copyright notice in place, and a git repository to push to. For the repository to appear here, you need to have a GitHub account which should become a member of our GitHub "organization". If you end up hosting your project in two or more online repositories (for example one on source.uit.no and one here), you can consider different strategies how to deal with them without confusion and chaos. In the following, we provide a little bit of guidance with all of this.
 
 
 ### Picking a license
 
 You need to choose a license that fits your project and is compatible with all licenses of libraries you use in your product. We place no restrictions on you which license that should be, however, if the choice is yours, two widely used ones that we can recommend are the MIT license for "everything goes" projects and the GPLv3 if you want a more restrictive viral license.
 
-The [MIT license](http://choosealicense.com/licenses/mit/) is a good pick when you want to place almost no restrictions on your product. People who build on your product have to credit you, and you can not be held liable for anything. That's it. The linked page includes instructions on how to apply this license.
+The [MIT license](http://choosealicense.com/licenses/mit/) is a good pick when you want to place almost no restrictions on your product. People who build on your product have to credit you, and you can not be held liable for anything. That's it.
 
-The [GPLv3](http://choosealicense.com/licenses/gpl-3.0/) is a more restrictive license that requires anybody who distributes or builds upon your product to make its source available under the same terms. Note that this does not rule out commercial uses of your product. The linked page includes instructions on how to apply this license.
+The [GPLv3](http://choosealicense.com/licenses/gpl-3.0/) is a more restrictive license that requires anybody who distributes or builds upon your product to make its source available under the same terms. Note that this does not rule out commercial uses of your product.
 
-If you want to read more about which license to pick, GitHub has made a handy guide: [choosealicense.com](http://choosealicense.com/). Other good starting points are [Civic commons'](http://wiki.civiccommons.org/Choosing_a_License) and [GNU / FSF's](http://www.gnu.org/licenses/license-recommendations.html) guides. Note that all of them recommend different licenses! Most licenses can roughly be placed into one of the two above outlined categories, though, and luckily most licenses in a category are compatible with each other.
+The linked pages include instructions on how to apply the respective license to your work.
+
+If you want to read more about licenses to pick, GitHub has made a handy guide: [choosealicense.com](http://choosealicense.com/). Other good starting points are [Civic commons'](http://wiki.civiccommons.org/Choosing_a_License) and [GNU / FSF's](http://www.gnu.org/licenses/license-recommendations.html) guides. Note that all of them recommend different licenses! Most licenses can roughly be placed into one of the two above outlined categories, though, and luckily most licenses in a category are compatible with each other.
 
 
 ### Copyright notice
@@ -40,12 +42,12 @@ Once you have a GitHub account, you have to be invited to the organization (you 
 
 ### Repositories in our GitHub organization
 
-You can either create a new repository from within the organization, or you can "transfer ownership" of an existing repository to the organization (use "UiT-ITA" as username to transfer ownership to). 
+You can either create a new repository from within the organization, or you can "transfer ownership" of an existing GitHub repository to the organization (use "UiT-ITA" as username to transfer ownership to). 
 
 
-### Repositories on source.uit.no
+### Strategies to deal with multiple repos (e.g. one on source.uit.no, one here)
 
-TODO (check [https://github.com/UiT-ITA/wiki/issues/1](https://github.com/UiT-ITA/wiki/issues/1))
+How you use your repositories here is up to you. You could use this place as your "origin" you push to all the time, or you could push only certain branches occasionally, or you could set up a hook on source.uit.no that pushes changes here automatically. We are not aware of really good "best practices" that we could recommend here, so just do what you think is best. Suggestions are welcome!
 
 
 ## Help!
