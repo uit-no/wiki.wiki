@@ -5,7 +5,9 @@ We publish our open source projects here.
 
 ## Publishing guidelines
 
-In order to publish your project here, you need a license and copyright notice in place, and a git repository to push to. For the repository to appear here, you need to have a GitHub account which should become a member of our GitHub "organization". If you end up hosting your project in two or more online repositories (for example one on source.uit.no and one here), you can consider different strategies how to deal with them without confusion and chaos. In the following, we provide a little bit of guidance with all of this.
+In order to publish your project here, you need a license and copyright notice in place, and a git repository to push to. For the repository to appear here, you need to have a GitHub account which should become a member of our GitHub "organization". If you end up hosting your project in two or more online repositories (for example one on source.uit.no and one here), you can consider different strategies how to deal with them without confusion and chaos.
+
+In the following, we provide a little bit of guidance with all of this.
 
 
 ### Picking a license
