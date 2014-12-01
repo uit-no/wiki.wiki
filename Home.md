@@ -12,7 +12,9 @@ In the following, we provide a little bit of guidance with all of this.
 
 ### Picking a license
 
-You need to choose a license that fits your project and is compatible with all licenses of libraries you use in your product. We place no restrictions on you which license that should be, however, if the choice is yours, two widely used ones that we can recommend are the MIT license for "everything goes" projects and the (A)GPLv3 if you want a more restrictive viral license.
+*Disclaimer: we're not lawyers. The following is not legal advice, just a starting point to help you make an informed decision.*
+
+You need to choose a license that fits your project and is **compatible with all licenses of libraries you link to or include** in your product. We place no restrictions on you which license that should be, however, if the choice is yours, two widely used ones that we can recommend are the MIT license for "everything goes" projects and the (A)GPLv3 if you want a more restrictive copyleft license.
 
 The [MIT license](http://choosealicense.com/licenses/mit/) is a good pick when you want to place almost no restrictions on your product. People who build on your product have to credit you, and you can not be held liable for anything. That's it. Anybody can build on your work and release the result as proprietary and closed-source software.
 
