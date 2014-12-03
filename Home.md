@@ -1,7 +1,5 @@
-<table><tr>
-<td><img src="https://raw.githubusercontent.com/uit-no/wiki/master/images/navnetrekk_128x152.png"/></td>
-<td><h1>UiT The Arctic University of Norway's GitHub organization</h1></td>
-</tr></table>
+![](https://raw.githubusercontent.com/uit-no/wiki/master/images/navnetrekk_128x152.png)
+# UiT The Arctic University of Norway's GitHub organization
 
 We publish some of our open source projects here.
 
