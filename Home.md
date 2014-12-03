@@ -15,7 +15,7 @@ In the following, we provide a little bit of guidance with all of this.
 
 *Disclaimer: we're not lawyers. The following is not legal advice, just a starting point to help you make an informed decision.*
 
-You need to choose a license that fits your work and is **compatible with all licenses of libraries you link to or include** in your work. We place no restrictions on you which license(s) that should be, however, if the choice is yours, two widely used ones that we can recommend are the [MIT license](http://choosealicense.com/licenses/mit/) for "everything goes" works and the ([A](http://choosealicense.com/licenses/agpl-3.0/))[GPLv3](http://choosealicense.com/licenses/gpl-3.0/) if you want a more restrictive copyleft license.
+You need to choose a license that fits your work and is **compatible with all licenses of libraries you link to or include** in your work. We place no restrictions on you which license(s) that should be, however, if the choice is yours, two widely used ones that we can recommend are the [MIT license](http://choosealicense.com/licenses/mit/) for "anything goes" works and the ([A](http://choosealicense.com/licenses/agpl-3.0/))[GPLv3](http://choosealicense.com/licenses/gpl-3.0/) if you want a more restrictive copyleft license.
 
 [More about licenses you can choose](More-about-licensing-options)
 
