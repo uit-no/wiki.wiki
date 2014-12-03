@@ -42,7 +42,7 @@ Most open-source licenses, both permissive and copyleft, require you to attribut
 Have one. Or [make one](https://help.github.com/articles/signing-up-for-a-new-github-account/). Name doesn't matter. Free account is fine.
 
 
-### Membership in "UiT-ITA" on GitHub
+### Membership in "uit-no" on GitHub
 
 Once you have a GitHub account, you have to be invited to the organization (it is not possible to apply for membership). Just contact one of the guys mentioned in ["Help!"](#help) below and we add you.
 
