@@ -49,7 +49,7 @@ Once you have a GitHub account, you have to be invited to the organization (it i
 
 ### Repositories in our GitHub organization
 
-You can either create a new repository from within the organization, or you can "transfer ownership" of an existing GitHub repository to the organization (use "UiT-ITA" as username to transfer ownership to). 
+You can either create a new repository from within the organization, or you can "transfer ownership" of an existing GitHub repository to the organization (use "uit-no" as username to transfer ownership to). 
 
 
 ### Strategies to deal with multiple repos (e.g. one on source.uit.no, one here)
