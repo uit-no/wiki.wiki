@@ -1,5 +1,7 @@
-![](https://avatars0.githubusercontent.com/u/9962660?v=3&s=200)
-# UiT The Arctic University of Norway's GitHub organization
+<table><tr>
+<td><img src="https://raw.githubusercontent.com/uit-no/wiki/master/images/navnetrekk_128x152.png"/></td>
+<td><h1>UiT The Arctic University of Norway's GitHub organization</h1></td>
+</tr></table>
 
 We publish some of our open source projects here.
 
