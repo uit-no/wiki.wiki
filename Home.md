@@ -37,7 +37,7 @@ If people from other organizations are involved, then... you figure it out.
 
 ### Crediting third-party works you use or distribute
 
-Most open-source licenses, both permissive and copyleft, require you to attribute the third-party work's copyright holders in some form in derived works. We find surprisingly little solid information on the net on how to do this correctly, but the following practices very likely get you covered:
+Most open-source licenses, both permissive and copyleft, require you to attribute the third-party work's copyright holders in some form in derived works. We find surprisingly little solid information on the net on how to do this correctly, and again, we're not lawyers, but the following practices very likely get you covered:
 
 * credit third-party libraries you use in your README file, for example in an "Acknowledgements" section. Include links to their web pages. This is often seen and probably more than enough to satisfy most attribution requirements. (You might even get away with less, but visibly crediting other people's works that help you along is certainly good practice.)
 * the most commonly seen practice to attribute third-party works in programs or web apps is to include the attributions in the program's "About" dialog (or page).
