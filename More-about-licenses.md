@@ -1,0 +1,9 @@
+*Disclaimer: we're not lawyers.*
+
+The [MIT license](http://choosealicense.com/licenses/mit/) is a good pick when you want to place almost no restrictions on your work. People who build on your work have to credit you, and you can not be held liable for anything. That's it. Anybody can build on your work and sell the result as proprietary and closed-source software.
+
+The [GPLv3](http://choosealicense.com/licenses/gpl-3.0/) is a more restrictive ["copyleft"](http://www.gnu.org/copyleft/copyleft.html) license that requires anybody who distributes or builds on your work to make its source available under the same terms. If your work is a server-side application, [consider](http://www.gnu.org/licenses/why-affero-gpl.html) to use the [AGPLv3](http://choosealicense.com/licenses/agpl-3.0/) instead. It is like the GPLv3, but has one additional clause: users who interact with the software over a network have the right to get its source ("network use is the same as distribution"). Note that commercial use of your work is never restricted.
+
+The linked pages include instructions on how to apply the respective license to your work.
+
+If you want to read more about open source licenses you can pick, good starting points are [Civic commons'](http://wiki.civiccommons.org/Choosing_a_License) and [GNU / FSF's](http://www.gnu.org/licenses/license-recommendations.html) guides. GitHub has also made a handy guide: [choosealicense.com](http://choosealicense.com/). Note that all of them recommend different licenses! Most licenses can roughly be placed into one of the two above outlined categories ("permissive" and "copyleft"), though, and luckily most licenses within a category are compatible with each other.
