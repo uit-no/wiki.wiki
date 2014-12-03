@@ -5,7 +5,7 @@ We publish our open source projects here.
 
 ## Publishing guidelines
 
-In order to publish your project here, you need a license and copyright notice in place, and a git repository to push to. For the repository to appear here, you need to have a GitHub account which should become a member of our GitHub "organization". If you end up hosting your project in two or more online repositories (for example one on source.uit.no and one here), you can consider different strategies for how to deal with them without confusion and chaos.
+In order to publish your work here, you need a license, copyright notice, and attributions to third-party works in place, and a git repository to push to. For the repository to appear here, you need to have a GitHub account which should become a member of our GitHub "organization". If you end up hosting your work in two or more online repositories (for example one on source.uit.no and one here), you can consider different strategies for how to deal with them without confusion and chaos.
 
 In the following, we provide a little bit of guidance with all of this.
 
@@ -14,11 +14,11 @@ In the following, we provide a little bit of guidance with all of this.
 
 *Disclaimer: we're not lawyers. The following is not legal advice, just a starting point to help you make an informed decision.*
 
-You need to choose a license that fits your project and is **compatible with all licenses of libraries you link to or include** in your product. We place no restrictions on you which license that should be, however, if the choice is yours, two widely used ones that we can recommend are the MIT license for "everything goes" projects and the (A)GPLv3 if you want a more restrictive copyleft license.
+You need to choose a license that fits your work and is **compatible with all licenses of libraries you link to or include** in your work. We place no restrictions on you which license(s) that should be, however, if the choice is yours, two widely used ones that we can recommend are the MIT license for "everything goes" works and the (A)GPLv3 if you want a more restrictive copyleft license.
 
-The [MIT license](http://choosealicense.com/licenses/mit/) is a good pick when you want to place almost no restrictions on your product. People who build on your product have to credit you, and you can not be held liable for anything. That's it. Anybody can build on your work and release the result as proprietary and closed-source software.
+The [MIT license](http://choosealicense.com/licenses/mit/) is a good pick when you want to place almost no restrictions on your work. People who build on your work have to credit you, and you can not be held liable for anything. That's it. Anybody can build on your work and sell the result as proprietary and closed-source software.
 
-The [GPLv3](http://choosealicense.com/licenses/gpl-3.0/) is a more restrictive ["copyleft"](http://www.gnu.org/copyleft/copyleft.html) license that requires anybody who distributes or builds on your product to make its source available under the same terms. If your product is a server-side application, [consider](http://www.gnu.org/licenses/why-affero-gpl.html) to use the [AGPLv3](http://choosealicense.com/licenses/agpl-3.0/) instead. It is like the GPLv3, but has one additional clause: users who interact with the software over a network have the right to get its source ("network use is the same as distribution"). Note that commercial use is never restricted.
+The [GPLv3](http://choosealicense.com/licenses/gpl-3.0/) is a more restrictive ["copyleft"](http://www.gnu.org/copyleft/copyleft.html) license that requires anybody who distributes or builds on your work to make its source available under the same terms. If your work is a server-side application, [consider](http://www.gnu.org/licenses/why-affero-gpl.html) to use the [AGPLv3](http://choosealicense.com/licenses/agpl-3.0/) instead. It is like the GPLv3, but has one additional clause: users who interact with the software over a network have the right to get its source ("network use is the same as distribution"). Note that commercial use of your work is never restricted.
 
 The linked pages include instructions on how to apply the respective license to your work.
 
@@ -27,11 +27,19 @@ If you want to read more about open source licenses you can pick, good starting 
 
 ### Copyright notice
 
-Your copyright notice should contain the names of all persons who are involved in development, and the university. Example:
+Your copyright notice should contain the names of all persons who are involved in development of your work, and the university. Example:
 
     Copyright (c) [year] [full name(s)], University of Tromsø - The Arctic University of Norway
 
 If people from other organizations are involved, then... you figure it out.
+
+
+### Crediting third-party works you use or distribute
+
+Most open-source licenses, both permissive and copyleft, require you to attribute the third-party work's copyright holders in some form in derived works. We find surprisingly little solid information on the net on how to do this correctly, but the following practices very likely get you covered:
+
+* credit third-party libraries you use in your README file, for example in an "Acknowledgements" section. Include links to their web pages. This is often seen and probably more than enough to satisfy most attribution requirements. (You might even get away with less, but visibly crediting other people's works that help you along is certainly good practice.)
+* the most commonly seen practice to attribute third-party works in programs or web apps is to include the attributions in the program's "About" dialog (or page).
 
 
 ### GitHub account
