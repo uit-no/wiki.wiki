@@ -1,4 +1,4 @@
-# The IT department's GitHub organization
+# ![](https://avatars0.githubusercontent.com/u/9962660?v=3&s=200) UiT The Arctic University of Norway's GitHub organization
 
 We publish our open source projects here.
 
@@ -29,7 +29,7 @@ If you want to read more about open source licenses you can pick, good starting 
 
 Your copyright notice should contain the names of all persons who are involved in development of your work, and the university. Example:
 
-    Copyright (c) [year] [full name(s)], University of Tromsø - The Arctic University of Norway
+    Copyright (c) [year] [full name(s)], UiT The Arctic University of Norway
 
 If people from other organizations are involved, then... you figure it out.
 
