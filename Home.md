@@ -8,7 +8,7 @@ We publish some of our open source projects here.
 
 In order to publish your work here, you want to have a license, copyright notice, and attributions to third-party works in place. You also need a git repository to push to. For it to appear here, you need to have a GitHub account which should become a member of our GitHub "organization"; then, you can create or move repositories in the organization. If you end up hosting your work in two or more online repositories (for example one on [source.uit.no](https://source.uit.no/) and one here), you can consider different strategies for how to deal with them without confusion and chaos.
 
-In the following, we provide a little bit of guidance (not instructions you have to follow to the letter) with all of this. Don't worry, it's not hard.
+In the following, we provide a little bit of guidance (not instructions you must follow to the letter) with all of this. Don't worry, it's not hard.
 
 
 ### Picking a license
