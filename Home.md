@@ -1,4 +1,5 @@
-# ![](https://avatars0.githubusercontent.com/u/9962660?v=3&s=200) UiT The Arctic University of Norway's GitHub organization
+![](https://avatars0.githubusercontent.com/u/9962660?v=3&s=200)
+# UiT The Arctic University of Norway's GitHub organization
 
 We publish our open source projects here.
 
