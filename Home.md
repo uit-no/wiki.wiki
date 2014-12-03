@@ -28,6 +28,8 @@ Your copyright notice should contain the names of all persons who are involved i
 
 If people from other organizations are involved, then... you figure it out.
 
+The copyright notice should appear in your README file. If your work is a program or web app, it should also appear in its "about" dialog or page. Depending in the license you choose, you might also have to put it in the license's file. Although not necessary, many developers also put the copyright notice at the beginning of every source file.
+
 
 ### Crediting third-party works you use or distribute
 
