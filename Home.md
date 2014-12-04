@@ -35,8 +35,8 @@ The copyright notice should appear in your README file. If your work is a progra
 
 Most open-source licenses, both permissive and copyleft, require you to attribute the third-party work's copyright holders in some form in derived works. We find surprisingly little solid information on the net on how to do this correctly, and again, we're not lawyers, but the following practices very likely get you covered:
 
-* credit third-party libraries you use in your README file, for example in an "Acknowledgements" section. Include links to their web pages. This is often seen and probably more than enough to satisfy most attribution requirements. (You might even get away with less, but visibly crediting other people's works that help you along is certainly good practice.)
-* the most commonly seen practice to attribute third-party works in programs or web apps is to include the attributions in the program's "About" dialog (or page).
+* credit third-party libraries you use in your README file, for example in an "Acknowledgements" section. Include links to their web pages and license files. This is often seen and probably more than enough to satisfy most attribution requirements. (You might even get away with less, but visibly crediting other people's works that help you along is certainly good practice.)
+* when you distribute binaries or web apps, an often seen practice to attribute third-party works is to include the attributions in the program's "About" dialog (or page).
 
 
 ### GitHub account
