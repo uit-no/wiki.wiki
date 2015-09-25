@@ -59,4 +59,4 @@ How you use your repositories here is up to you. You could use this place as you
 
 ## Help!
 
-Go ask (in no particular order) Lars Tiede, Jonas Juselius, or Ole Martin Bjørndalen.
+Go ask (in no particular order) Lars Tiede or Ole Martin Bjørndalen.
